@@ -198,7 +198,7 @@
     "id": "TASK-15",
     "title": "Build sector_rotation.py",
     "description": "Tracks money flow across 11 sectors. Identifies leading vs lagging sectors. Built by sub-agent.",
-    "status": "Testing",
+    "status": "Done",
     "priority": "Medium",
     "assignee": "Rara",
     "tags": [
@@ -206,13 +206,13 @@
       "tool"
     ],
     "created": "2026-01-31 21:00",
-    "updated": "2026-01-31 22:00"
+    "updated": "2026-02-13 16:09"
   },
   {
     "id": "TASK-16",
     "title": "Build earnings_calendar.py",
     "description": "Earnings calendar tracker for the ticker universe. Built by sub-agent.",
-    "status": "Testing",
+    "status": "Done",
     "priority": "Medium",
     "assignee": "Rara",
     "tags": [
@@ -220,13 +220,13 @@
       "tool"
     ],
     "created": "2026-01-31 21:00",
-    "updated": "2026-01-31 22:00"
+    "updated": "2026-02-13 16:09"
   },
   {
     "id": "TASK-17",
     "title": "Build dark_pool_tracker.py",
     "description": "Reveals institutional accumulation via dark pool data. Built by sub-agent.",
-    "status": "Testing",
+    "status": "Done",
     "priority": "Medium",
     "assignee": "Rara",
     "tags": [
@@ -234,13 +234,13 @@
       "tool"
     ],
     "created": "2026-01-31 21:00",
-    "updated": "2026-01-31 22:00"
+    "updated": "2026-02-13 16:09"
   },
   {
     "id": "TASK-18",
     "title": "Build signal_tracker.py",
     "description": "Records every signal and tracks win/loss rates by pattern type over time. signal_history.db created.",
-    "status": "Testing",
+    "status": "Done",
     "priority": "Medium",
     "assignee": "Rara",
     "tags": [
@@ -248,7 +248,7 @@
       "tool"
     ],
     "created": "2026-01-31 21:00",
-    "updated": "2026-01-31 22:00"
+    "updated": "2026-02-13 16:09"
   },
   {
     "id": "TASK-19",
@@ -568,7 +568,7 @@
     "id": "TASK-41",
     "title": "Build Alert System (alert_system.py)",
     "description": "Alert system for scanner events. Notifications when signals fire.",
-    "status": "Testing",
+    "status": "Done",
     "priority": "Medium",
     "assignee": "Rara",
     "tags": [
@@ -576,7 +576,7 @@
       "notifications"
     ],
     "created": "2026-01-31 19:00",
-    "updated": "2026-01-31 21:00"
+    "updated": "2026-02-13 16:09"
   },
   {
     "id": "TASK-42",
